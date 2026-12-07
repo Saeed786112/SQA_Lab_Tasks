@@ -116,7 +116,11 @@ Through these practical exercises, I aim to develop skills in:
 | Student ID | [CSC-23F-100] |
 | Email | [saeed7869898@gmail.com] |
 | Instructor | [Sir, Hassan Raza] |
+<<<<<<< HEAD
 | University | [SMI University,Karachi] |
+=======
+| University | [SMI University, karachi] |
+>>>>>>> 3739d32 (Update README with personal information)
 | Repository | SQA_Lab_Tasks |
 | Programming Language | Python |
 
@@ -140,4 +144,8 @@ Email: [saeed7869898@gmail.com]
 
 ---
 
+<<<<<<< HEAD
 *This repository is maintained for academic learning, practical assignments, and implementation of Software Quality Engineering concepts.*
+=======
+*This repository is maintained for academic learning, practical assignments, and implementation of Software Quality Engineering concepts.*
+>>>>>>> 3739d32 (Update README with personal information)
