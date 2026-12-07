@@ -43,7 +43,7 @@ SQA-lab-12/
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/abdulqadir-004/SQA-lab-tasks.git
+git clone https://github.com/saeed786112/SQA-lab-tasks.git
 ```
 
 ### 2. Navigate to Lab 12
@@ -68,7 +68,7 @@ Make sure Python 3 and all required dependencies are installed before running th
 
 ## 👨‍💻 Author
 
-**Abdul Qadir Jakhro**
+** Saeed Ahmed **
 
 
 BS Computer Science  
@@ -79,7 +79,7 @@ Sindh Madressatul Islam University (SMIU)
 - **Course:** Software Quality Engineering
 - **Lab:** 12
 - **Instructor:** Hassan Raza
-- **Repository:** [SQA-lab-tasks](https://github.com/abdulqadir-004/SQA-lab-tasks.git)
+- **Repository:** [SQA-lab-tasks](https://github.com/saeed786112/SQA-lab-tasks.git)
 
 ---
 
