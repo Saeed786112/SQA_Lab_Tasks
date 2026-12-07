@@ -136,7 +136,7 @@ Software / Computer Science Student
 
 GitHub: [@Saeed786112](https://github.com/Saeed786112)
 
-Email: [Your Email Address]
+Email: [saeed7869898@gmail.com]
 
 ---
 
