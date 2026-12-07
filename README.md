@@ -113,10 +113,10 @@ Through these practical exercises, I aim to develop skills in:
 |---|---|
 | Course | Software Quality Engineering |
 | Student Name | Saeed Ahmed |
-| Student ID | [Your Student ID] |
-| Email | [Your Email Address] |
-| Instructor | [Instructor Name] |
-| University | [Your University Name] |
+| Student ID | [CSC-23F-100] |
+| Email | [saeed7869898@gmail.com] |
+| Instructor | [Sir, Hassan Raza] |
+| University | [SMI University,Karachi] |
 | Repository | SQA_Lab_Tasks |
 | Programming Language | Python |
 
